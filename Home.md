@@ -1,0 +1,1 @@
+This was just a project to get myself familiar with how Golang objects work and what you can do with them especially regarding inheritance. I hope that this little project may provide insight to some that might be confused about Golang "Embedding" or more commonly known inheritance. Thanks for taking a look! 💟 
